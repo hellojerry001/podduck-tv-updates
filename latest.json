@@ -1,8 +1,8 @@
 {
   "packageName": "com.podduck.tv",
-  "versionCode": 106,
-  "version": "0.1.6",
-  "size": 4653706,
-  "sha256": "d4c5d800c8d7bd8fe386159fff30a94a5dae8b97d7daa7e63680f8d57f2924a0",
-  "notes": "新增 GitHub 版本检查和应用内下载。在「我的」可手动检查更新，安装前校验文件和签名。支持 Android 4.4，首次请手动覆盖安装。"
+  "versionCode": 107,
+  "version": "0.1.7",
+  "size": 4649610,
+  "sha256": "2d9cced0c628d6d8a527a636c37c0222ef960eae392da643f0050e87ed112d95",
+  "notes": "「电视」恢复与电影、播客一致的推荐区和横排频道墙。左右浏览卡片，确认播放。全屏选台面板从左侧展开，当前频道信息移到右下角。返回收起面板，退出播放回到原卡片。"
 }
