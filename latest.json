@@ -1,0 +1,8 @@
+{
+  "packageName": "com.podduck.tv",
+  "versionCode": 106,
+  "version": "0.1.6",
+  "size": 4653706,
+  "sha256": "d4c5d800c8d7bd8fe386159fff30a94a5dae8b97d7daa7e63680f8d57f2924a0",
+  "notes": "新增 GitHub 版本检查和应用内下载。在「我的」可手动检查更新，安装前校验文件和签名。支持 Android 4.4，首次请手动覆盖安装。"
+}
