@@ -1,8 +1,8 @@
 {
   "packageName": "com.podduck.tv",
-  "versionCode": 108,
-  "version": "0.1.8",
+  "versionCode": 109,
+  "version": "0.1.9",
   "size": 4893324,
-  "sha256": "71cf379d9aab1fc9739f8aff248300179cbd70fc4acc80d6be2d19a096217a30",
-  "notes": "「音乐」新增上海动感 101 直播和周杰伦、孙燕姿、周传雄各 5 首精选歌曲。15 首均有 Apple Music 试听入口，13 首另有 YouTube 完整 MV。左右选择平台，确认在电视打开，也可用手机扫码。"
+  "sha256": "900f4a63603d5a0ff3dd30a342a614ddeb7d0c38323dbc3cdea7ce5c27ed8322",
+  "notes": "修复音乐、电台和播客播放时底部操作提示一直显示的问题。与电影、电视直播一致，正常播放约 5 秒后隐藏，操作遥控器后约 4 秒再次隐藏。歌词、字幕继续显示，暂停、缓冲和播放失败时保留提示。"
 }
