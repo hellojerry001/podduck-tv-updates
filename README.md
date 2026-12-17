@@ -1,12 +1,12 @@
 # Podduck TV · Android 4.4 兼容版
 
-[下载 0.1.9 安装包](https://raw.githubusercontent.com/hellojerry001/podduck-tv-updates/main/Podduck-TV-OPPO-Android4.4-0.1.9.apk)
+[下载 0.1.10 安装包](https://raw.githubusercontent.com/hellojerry001/podduck-tv-updates/main/Podduck-TV-OPPO-Android4.4-0.1.10.apk)
 
-## 0.1.9 更新说明
+## 0.1.10 更新说明
 
-修复音乐、电台和播客播放时底部操作提示一直显示的问题。与电影、电视直播一致，正常播放约 5 秒后隐藏，操作遥控器后约 4 秒再次隐藏。歌词、字幕继续显示，暂停、缓冲和播放失败时保留提示。
+阅读页默认只显示正文，隐藏书名、进度和操作提示。左右翻页带轻滑和页边阴影，长按方向键快速翻页。上下调整字号，按确认查看书名和进度并跳转，返回可收起面板。
 
 首次使用远程更新，请先手动覆盖安装 0.1.6 或更新版本。以后打开「我的 → 检查更新」即可。
 请保留原应用，卸载会清除本机数据。
 
-版本号 109 · SHA-256 `900f4a63603d5a0ff3dd30a342a614ddeb7d0c38323dbc3cdea7ce5c27ed8322`
+版本号 110 · SHA-256 `c72923ed5c949e4e119909a9d3fe70254e6c05ef9035c3a395aa9c0f0727aa0a`
